@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|c:\\users\\flowup\\desktop\\cours\\unity\\projetfinale\\assets\\scripts\\scoremanager1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\scoremanager1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|c:\\users\\flowup\\desktop\\cours\\unity\\projetfinale\\assets\\scripts\\sceneup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sceneup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\assets\\scripts\\pacmanmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pacmanmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|c:\\users\\flowup\\desktop\\cours\\unity\\projetfinale\\assets\\scripts\\iaidestination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\iaidestination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|c:\\users\\flowup\\desktop\\cours\\unity\\projetfinale\\assets\\scripts\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|c:\\users\\flowup\\desktop\\cours\\unity\\projetfinale\\assets\\scripts\\sonsambiance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sonsambiance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\assets\\scripts\\poweruptrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\poweruptrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScoreManager1.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\ScoreManager1.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\ScoreManager1.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\ScoreManager1.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\ScoreManager1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T16:48:23.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SceneUp.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\SceneUp.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\SceneUp.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\SceneUp.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\SceneUp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T16:47:03.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "iAiDestination.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\iAiDestination.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\iAiDestination.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\iAiDestination.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\iAiDestination.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T16:26:32.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "test.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\test.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\test.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\test.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T16:11:21.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PowerUpTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T14:57:37.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PacmanMovement.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PacmanMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\PacmanMovement.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PacmanMovement.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\PacmanMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T15:00:33.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SonsAmbiance.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T10:40:39.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\assets\\scripts\\sonsambiance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sonsambiance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|c:\\users\\flowup\\desktop\\cours\\unity\\projetfinale\\assets\\scripts\\pacmanmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\pacmanmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\assets\\scripts\\poweruptrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B90C2716-043A-4311-453C-BBB7285EF61D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\poweruptrigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": []
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "c9d06c8b-da16-4d13-b356-feb528b535d2",
+        "Display": 0,
+        "X": 911,
+        "Y": 0,
+        "Width": 970,
+        "Height": 773,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PowerUpTrigger.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\PowerUpTrigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T14:57:37.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PacmanMovement.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PacmanMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\PacmanMovement.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\PacmanMovement.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\PacmanMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T15:00:33.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SonsAmbiance.cs",
+              "DocumentMoniker": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "RelativeDocumentMoniker": "Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "ToolTip": "C:\\Users\\FlowUP\\Desktop\\cours\\unity\\ProjetFinale\\Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "RelativeToolTip": "Assets\\SCRIPTS\\SonsAmbiance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-17T10:40:39.414Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
